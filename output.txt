@@ -1,0 +1,378 @@
+╭─    /Volumes/AdityaO/Py/Collage_project/Smart-Care-Research ─ ✔  Smart-Care-Research   16:10:41  ─╮
+╰─ pip install -r requirements.txt                                                                        ─╯
+Collecting fastapi (from -r requirements.txt (line 1))
+  Downloading fastapi-0.136.0-py3-none-any.whl.metadata (28 kB)
+Collecting uvicorn (from -r requirements.txt (line 2))
+  Downloading uvicorn-0.44.0-py3-none-any.whl.metadata (6.7 kB)
+Collecting python-multipart (from -r requirements.txt (line 3))
+  Downloading python_multipart-0.0.26-py3-none-any.whl.metadata (2.1 kB)
+Collecting jinja2 (from -r requirements.txt (line 4))
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting pandas (from -r requirements.txt (line 5))
+  Downloading pandas-3.0.2-cp314-cp314-macosx_11_0_arm64.whl.metadata (79 kB)
+Collecting numpy (from -r requirements.txt (line 6))
+  Using cached numpy-2.4.4-cp314-cp314-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Collecting scikit-learn (from -r requirements.txt (line 7))
+  Downloading scikit_learn-1.8.0-cp314-cp314-macosx_12_0_arm64.whl.metadata (11 kB)
+ERROR: Ignored the following versions that require a different python version: 1.21.2 Requires-Python >=3.7,<3.11; 1.21.3 Requires-Python >=3.7,<3.11; 1.21.4 Requires-Python >=3.7,<3.11; 1.21.5 Requires-Python >=3.7,<3.11; 1.21.6 Requires-Python >=3.7,<3.11; 1.26.0 Requires-Python >=3.9,<3.13; 1.26.1 Requires-Python >=3.9,<3.13
+ERROR: Could not find a version that satisfies the requirement tensorflow (from versions: none)
+
+[notice] A new release of pip is available: 26.0 -> 26.0.1
+[notice] To update, run: pip install --upgrade pip
+ERROR: No matching distribution found for tensorflow
+╭─    /Volumes/AdityaO/Py/C/Smart-Care-Research ────── 1 ✘  8s   Smart-Care-Research   16:10:54  ─╮
+╰─ python models/training/train_diabetes.py                                                               ─╯
+Training Diabetes Neural Network...
+Using features mask: [1 1 1 0 1 1 1 1]
+Selected 7 features.
+/Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/venv/lib/python3.13/site-packages/keras/src/layers/core/dense.py:106: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+Starting training...
+Epoch 1/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 54s 3s/step - accuracy: 0.6562 - loss: 0.6394
+Epoch 1: val_accuracy improved from None to 0.66234, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 1: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+20/20 ━━━━━━━━━━━━━━━━━━━━ 4s 47ms/step - accuracy: 0.6140 - loss: 0.6557 - val_accuracy: 0.6623 - val_loss: 0.6332
+Epoch 2/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.6250 - loss: 0.6353
+Epoch 2: val_accuracy improved from 0.66234 to 0.68182, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 2: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 4ms/step - accuracy: 0.6889 - loss: 0.5989 - val_accuracy: 0.6818 - val_loss: 0.5936
+Epoch 3/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.6250 - loss: 0.6378
+Epoch 3: val_accuracy did not improve from 0.68182
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7020 - loss: 0.5514 - val_accuracy: 0.6623 - val_loss: 0.5700
+Epoch 4/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 9ms/step - accuracy: 0.9062 - loss: 0.4350
+Epoch 4: val_accuracy improved from 0.68182 to 0.69481, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 4: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7101 - loss: 0.5348 - val_accuracy: 0.6948 - val_loss: 0.5571
+Epoch 5/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.7812 - loss: 0.4542
+Epoch 5: val_accuracy improved from 0.69481 to 0.70130, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 5: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7264 - loss: 0.5150 - val_accuracy: 0.7013 - val_loss: 0.5506
+Epoch 6/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 12ms/step - accuracy: 0.8125 - loss: 0.5426
+Epoch 6: val_accuracy improved from 0.70130 to 0.71429, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 6: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 3ms/step - accuracy: 0.7476 - loss: 0.4913 - val_accuracy: 0.7143 - val_loss: 0.5475
+Epoch 7/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 13ms/step - accuracy: 0.5625 - loss: 0.6413
+Epoch 7: val_accuracy did not improve from 0.71429
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 3ms/step - accuracy: 0.7427 - loss: 0.4939 - val_accuracy: 0.7143 - val_loss: 0.5449
+Epoch 8/100
+15/20 ━━━━━━━━━━━━━━━━━━━━ 0s 4ms/step - accuracy: 0.7760 - loss: 0.4569 
+Epoch 8: val_accuracy did not improve from 0.71429
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 8ms/step - accuracy: 0.7736 - loss: 0.4711 - val_accuracy: 0.7013 - val_loss: 0.5415
+Epoch 9/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - accuracy: 0.7812 - loss: 0.3791
+Epoch 9: val_accuracy did not improve from 0.71429
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 3ms/step - accuracy: 0.7687 - loss: 0.4635 - val_accuracy: 0.7078 - val_loss: 0.5395
+Epoch 10/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 32ms/step - accuracy: 0.7500 - loss: 0.4426
+Epoch 10: val_accuracy did not improve from 0.71429
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 4ms/step - accuracy: 0.7638 - loss: 0.4629 - val_accuracy: 0.7143 - val_loss: 0.5368
+Epoch 11/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 13ms/step - accuracy: 0.7188 - loss: 0.4675
+Epoch 11: val_accuracy did not improve from 0.71429
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7818 - loss: 0.4636 - val_accuracy: 0.7078 - val_loss: 0.5340
+Epoch 12/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 14ms/step - accuracy: 0.8438 - loss: 0.3008
+Epoch 12: val_accuracy did not improve from 0.71429
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7769 - loss: 0.4595 - val_accuracy: 0.7013 - val_loss: 0.5319
+Epoch 13/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.8438 - loss: 0.4392
+Epoch 13: val_accuracy did not improve from 0.71429
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7801 - loss: 0.4504 - val_accuracy: 0.7013 - val_loss: 0.5309
+Epoch 14/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 12ms/step - accuracy: 0.7812 - loss: 0.4946
+Epoch 14: val_accuracy did not improve from 0.71429
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7834 - loss: 0.4570 - val_accuracy: 0.6948 - val_loss: 0.5306
+Epoch 15/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.7812 - loss: 0.4704
+Epoch 15: val_accuracy did not improve from 0.71429
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 3ms/step - accuracy: 0.7899 - loss: 0.4367 - val_accuracy: 0.7143 - val_loss: 0.5284
+Epoch 16/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 16ms/step - accuracy: 0.8438 - loss: 0.3654
+Epoch 16: val_accuracy improved from 0.71429 to 0.72727, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 16: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7948 - loss: 0.4478 - val_accuracy: 0.7273 - val_loss: 0.5289
+Epoch 17/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.7812 - loss: 0.5703
+Epoch 17: val_accuracy did not improve from 0.72727
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7915 - loss: 0.4382 - val_accuracy: 0.7143 - val_loss: 0.5266
+Epoch 18/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.8750 - loss: 0.3423
+Epoch 18: val_accuracy improved from 0.72727 to 0.73377, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 18: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7785 - loss: 0.4484 - val_accuracy: 0.7338 - val_loss: 0.5250
+Epoch 19/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.8125 - loss: 0.3630
+Epoch 19: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7834 - loss: 0.4446 - val_accuracy: 0.7208 - val_loss: 0.5257
+Epoch 20/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.7500 - loss: 0.4632
+Epoch 20: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7964 - loss: 0.4449 - val_accuracy: 0.7208 - val_loss: 0.5224
+Epoch 21/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.8438 - loss: 0.3832
+Epoch 21: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7899 - loss: 0.4452 - val_accuracy: 0.7143 - val_loss: 0.5186
+Epoch 22/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.7500 - loss: 0.4709
+Epoch 22: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 3ms/step - accuracy: 0.7866 - loss: 0.4404 - val_accuracy: 0.7208 - val_loss: 0.5202
+Epoch 23/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.8438 - loss: 0.3104
+Epoch 23: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7769 - loss: 0.4468 - val_accuracy: 0.7273 - val_loss: 0.5190
+Epoch 24/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 12ms/step - accuracy: 0.7188 - loss: 0.4750
+Epoch 24: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7801 - loss: 0.4302 - val_accuracy: 0.7273 - val_loss: 0.5181
+Epoch 25/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 12ms/step - accuracy: 0.8125 - loss: 0.4862
+Epoch 25: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 3ms/step - accuracy: 0.7801 - loss: 0.4413 - val_accuracy: 0.7208 - val_loss: 0.5213
+Epoch 26/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.8438 - loss: 0.4769
+Epoch 26: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7997 - loss: 0.4281 - val_accuracy: 0.7273 - val_loss: 0.5220
+Epoch 27/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.7500 - loss: 0.4113
+Epoch 27: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7801 - loss: 0.4254 - val_accuracy: 0.7273 - val_loss: 0.5237
+Epoch 28/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.8438 - loss: 0.3817
+Epoch 28: val_accuracy did not improve from 0.73377
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7915 - loss: 0.4216 - val_accuracy: 0.7338 - val_loss: 0.5252
+Epoch 29/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.8125 - loss: 0.3759
+Epoch 29: val_accuracy improved from 0.73377 to 0.74026, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 29: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7932 - loss: 0.4275 - val_accuracy: 0.7403 - val_loss: 0.5224
+Epoch 30/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 17ms/step - accuracy: 0.7812 - loss: 0.5585
+Epoch 30: val_accuracy did not improve from 0.74026
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.8013 - loss: 0.4295 - val_accuracy: 0.7338 - val_loss: 0.5178
+Epoch 31/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.7500 - loss: 0.4583
+Epoch 31: val_accuracy did not improve from 0.74026
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7899 - loss: 0.4249 - val_accuracy: 0.7338 - val_loss: 0.5156
+Epoch 32/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 9ms/step - accuracy: 0.8750 - loss: 0.3480
+Epoch 32: val_accuracy improved from 0.74026 to 0.74675, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 32: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/diabetes_model.h5
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 3ms/step - accuracy: 0.7964 - loss: 0.4188 - val_accuracy: 0.7468 - val_loss: 0.5203
+Epoch 33/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.7500 - loss: 0.5434
+Epoch 33: val_accuracy did not improve from 0.74675
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.8062 - loss: 0.4287 - val_accuracy: 0.7403 - val_loss: 0.5209
+Epoch 34/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 9ms/step - accuracy: 0.8125 - loss: 0.3736
+Epoch 34: val_accuracy did not improve from 0.74675
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7883 - loss: 0.4274 - val_accuracy: 0.7468 - val_loss: 0.5201
+Epoch 35/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 9ms/step - accuracy: 0.8750 - loss: 0.3710
+Epoch 35: val_accuracy did not improve from 0.74675
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7899 - loss: 0.4365 - val_accuracy: 0.7468 - val_loss: 0.5221
+Epoch 36/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.7812 - loss: 0.4160
+Epoch 36: val_accuracy did not improve from 0.74675
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.8094 - loss: 0.4186 - val_accuracy: 0.7468 - val_loss: 0.5228
+Epoch 37/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.6562 - loss: 0.6938
+Epoch 37: val_accuracy did not improve from 0.74675
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.7948 - loss: 0.4340 - val_accuracy: 0.7468 - val_loss: 0.5224
+Epoch 38/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 10ms/step - accuracy: 0.8125 - loss: 0.4438
+Epoch 38: val_accuracy did not improve from 0.74675
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.8143 - loss: 0.3934 - val_accuracy: 0.7403 - val_loss: 0.5260
+Epoch 39/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.8125 - loss: 0.4322
+Epoch 39: val_accuracy did not improve from 0.74675
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.8094 - loss: 0.4132 - val_accuracy: 0.7403 - val_loss: 0.5283
+Epoch 40/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 11ms/step - accuracy: 0.6875 - loss: 0.5858
+Epoch 40: val_accuracy did not improve from 0.74675
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7932 - loss: 0.4211 - val_accuracy: 0.7403 - val_loss: 0.5281
+Epoch 41/100
+ 1/20 ━━━━━━━━━━━━━━━━━━━━ 0s 12ms/step - accuracy: 0.9375 - loss: 0.3286
+Epoch 41: val_accuracy did not improve from 0.74675
+20/20 ━━━━━━━━━━━━━━━━━━━━ 0s 3ms/step - accuracy: 0.8062 - loss: 0.4290 - val_accuracy: 0.7403 - val_loss: 0.5229
+5/5 ━━━━━━━━━━━━━━━━━━━━ 0s 2ms/step - accuracy: 0.7338 - loss: 0.5156 
+Test Accuracy: 73.38%
+╭─    /Volumes/AdityaO/Py/C/Smart-Care-Research ──── ✔  3m 16s   Smart-Care-Research   16:14:18  ─╮
+╰─ python models/training/train_skin.py                                                                   ─╯
+Training Skin Disease CNN (MobileNetV2)...
+Found 8012 images belonging to 7 classes.
+Found 2003 images belonging to 7 classes.
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/mobilenet_v2/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_224_no_top.h5
+9406464/9406464 ━━━━━━━━━━━━━━━━━━━━ 8s 1us/step 
+Starting training...
+Epoch 1/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 1s/step - accuracy: 0.6527 - loss: 1.0608   
+Epoch 1: val_accuracy improved from None to 0.71018, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 1: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 377s 1s/step - accuracy: 0.6815 - loss: 0.9432 - val_accuracy: 0.7102 - val_loss: 0.8054
+Epoch 2/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 1:14 301ms/step - accuracy: 0.7188 - loss: 0.9494/Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/venv/lib/python3.13/site-packages/keras/src/trainers/epoch_iterator.py:116: UserWarning: Your input ran out of data; interrupting training. Make sure that your dataset or generator can generate at least `steps_per_epoch * epochs` batches. You may need to use the `.repeat()` function when building your dataset.
+  self._interrupted_warning()
+
+Epoch 2: val_accuracy improved from 0.71018 to 0.71169, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 2: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 68s 271ms/step - accuracy: 0.7188 - loss: 0.9494 - val_accuracy: 0.7117 - val_loss: 0.8054
+Epoch 3/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 2s/step - accuracy: 0.7081 - loss: 0.8316  
+Epoch 3: val_accuracy improved from 0.71169 to 0.72732, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 3: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 538s 2s/step - accuracy: 0.7142 - loss: 0.8196 - val_accuracy: 0.7273 - val_loss: 0.7730
+Epoch 4/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 3:58 957ms/step - accuracy: 0.8125 - loss: 0.6308
+Epoch 4: val_accuracy improved from 0.72732 to 0.73185, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 4: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 82s 324ms/step - accuracy: 0.8125 - loss: 0.6308 - val_accuracy: 0.7319 - val_loss: 0.7662
+Epoch 5/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 1s/step - accuracy: 0.7188 - loss: 0.8007  
+Epoch 5: val_accuracy improved from 0.73185 to 0.73639, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 5: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 391s 2s/step - accuracy: 0.7222 - loss: 0.7873 - val_accuracy: 0.7364 - val_loss: 0.7440
+Epoch 6/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 1:22 331ms/step - accuracy: 0.7500 - loss: 0.5598
+Epoch 6: val_accuracy improved from 0.73639 to 0.73992, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 6: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 107s 428ms/step - accuracy: 0.7500 - loss: 0.5598 - val_accuracy: 0.7399 - val_loss: 0.7380
+Epoch 7/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 2s/step - accuracy: 0.7196 - loss: 0.7766   
+Epoch 7: val_accuracy improved from 0.73992 to 0.74496, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 7: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 514s 2s/step - accuracy: 0.7238 - loss: 0.7645 - val_accuracy: 0.7450 - val_loss: 0.7250
+Epoch 8/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 1:07 269ms/step - accuracy: 0.8125 - loss: 0.5694
+Epoch 8: val_accuracy improved from 0.74496 to 0.74546, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 8: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 107s 428ms/step - accuracy: 0.8125 - loss: 0.5694 - val_accuracy: 0.7455 - val_loss: 0.7254
+Epoch 9/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 2s/step - accuracy: 0.7266 - loss: 0.7600  
+Epoch 9: val_accuracy improved from 0.74546 to 0.74798, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 9: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 457s 2s/step - accuracy: 0.7328 - loss: 0.7424 - val_accuracy: 0.7480 - val_loss: 0.7078
+Epoch 10/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 1:12 290ms/step - accuracy: 0.6875 - loss: 0.7533
+Epoch 10: val_accuracy did not improve from 0.74798
+250/250 ━━━━━━━━━━━━━━━━━━━━ 57s 227ms/step - accuracy: 0.6875 - loss: 0.7533 - val_accuracy: 0.7465 - val_loss: 0.7128
+Epoch 11/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 1s/step - accuracy: 0.7411 - loss: 0.7327  
+Epoch 11: val_accuracy improved from 0.74798 to 0.74849, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 11: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 347s 1s/step - accuracy: 0.7405 - loss: 0.7374 - val_accuracy: 0.7485 - val_loss: 0.7078
+Epoch 12/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 2:14 538ms/step - accuracy: 0.8750 - loss: 0.5299
+Epoch 12: val_accuracy did not improve from 0.74849
+250/250 ━━━━━━━━━━━━━━━━━━━━ 58s 233ms/step - accuracy: 0.8750 - loss: 0.5299 - val_accuracy: 0.7470 - val_loss: 0.7059
+Epoch 13/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 1s/step - accuracy: 0.7433 - loss: 0.7147      
+Epoch 13: val_accuracy improved from 0.74849 to 0.74950, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 13: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 346s 1s/step - accuracy: 0.7377 - loss: 0.7245 - val_accuracy: 0.7495 - val_loss: 0.7055
+Epoch 14/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 1:11 287ms/step - accuracy: 0.7812 - loss: 0.5628
+Epoch 14: val_accuracy improved from 0.74950 to 0.75000, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 14: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 61s 242ms/step - accuracy: 0.7812 - loss: 0.5628 - val_accuracy: 0.7500 - val_loss: 0.7051
+Epoch 15/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 1s/step - accuracy: 0.7518 - loss: 0.6983  
+Epoch 15: val_accuracy improved from 0.75000 to 0.76109, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 15: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 367s 1s/step - accuracy: 0.7467 - loss: 0.7120 - val_accuracy: 0.7611 - val_loss: 0.6838
+Epoch 16/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 1:24 338ms/step - accuracy: 0.6250 - loss: 0.9645
+Epoch 16: val_accuracy did not improve from 0.76109
+250/250 ━━━━━━━━━━━━━━━━━━━━ 67s 268ms/step - accuracy: 0.6250 - loss: 0.9645 - val_accuracy: 0.7596 - val_loss: 0.6879
+Epoch 17/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 1s/step - accuracy: 0.7479 - loss: 0.6926  
+Epoch 17: val_accuracy did not improve from 0.76109
+250/250 ━━━━━━━━━━━━━━━━━━━━ 397s 2s/step - accuracy: 0.7460 - loss: 0.7075 - val_accuracy: 0.7530 - val_loss: 0.7045
+Epoch 18/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 2:37 634ms/step - accuracy: 0.6875 - loss: 0.8538
+Epoch 18: val_accuracy did not improve from 0.76109
+250/250 ━━━━━━━━━━━━━━━━━━━━ 67s 267ms/step - accuracy: 0.6875 - loss: 0.8538 - val_accuracy: 0.7535 - val_loss: 0.7019
+Epoch 19/20
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 1s/step - accuracy: 0.7613 - loss: 0.6805  
+Epoch 19: val_accuracy did not improve from 0.76109
+250/250 ━━━━━━━━━━━━━━━━━━━━ 385s 2s/step - accuracy: 0.7580 - loss: 0.6824 - val_accuracy: 0.7611 - val_loss: 0.6818
+Epoch 20/20
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 2:03 494ms/step - accuracy: 0.6250 - loss: 1.0910
+Epoch 20: val_accuracy improved from 0.76109 to 0.76260, saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+
+Epoch 20: finished saving model to /Volumes/AdityaOne/Python/Collage_project/Smart-Care-Research/models/skin_model.h5
+250/250 ━━━━━━━━━━━━━━━━━━━━ 67s 267ms/step - accuracy: 0.6250 - loss: 1.0910 - val_accuracy: 0.7626 - val_loss: 0.6814
+
+Fine-tuning...
+Epoch 1/10
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 2s/step - accuracy: 0.6384 - loss: 1.0546    
+Epoch 1: val_accuracy did not improve from 0.76260
+250/250 ━━━━━━━━━━━━━━━━━━━━ 496s 2s/step - accuracy: 0.6688 - loss: 0.9673 - val_accuracy: 0.7455 - val_loss: 0.7569
+Epoch 2/10
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 2:56 709ms/step - accuracy: 0.6562 - loss: 0.9748
+Epoch 2: val_accuracy did not improve from 0.76260
+250/250 ━━━━━━━━━━━━━━━━━━━━ 58s 231ms/step - accuracy: 0.6562 - loss: 0.9748 - val_accuracy: 0.7445 - val_loss: 0.7519
+Epoch 3/10
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 1s/step - accuracy: 0.7008 - loss: 0.8517  
+Epoch 3: val_accuracy did not improve from 0.76260
+250/250 ━━━━━━━━━━━━━━━━━━━━ 389s 2s/step - accuracy: 0.7105 - loss: 0.8220 - val_accuracy: 0.7434 - val_loss: 0.7963
+Epoch 4/10
+  1/250 ━━━━━━━━━━━━━━━━━━━━ 1:50 442ms/step - accuracy: 0.8125 - loss: 0.7519
+Epoch 4: val_accuracy did not improve from 0.76260
+250/250 ━━━━━━━━━━━━━━━━━━━━ 72s 289ms/step - accuracy: 0.8125 - loss: 0.7519 - val_accuracy: 0.7455 - val_loss: 0.7948
+Epoch 5/10
+250/250 ━━━━━━━━━━━━━━━━━━━━ 0s 2s/step - accuracy: 0.7309 - loss: 0.7643  
+Epoch 5: val_accuracy did not improve from 0.76260
+250/250 ━━━━━━━━━━━━━━━━━━━━ 451s 2s/step - accuracy: 0.7306 - loss: 0.7550 - val_accuracy: 0.7465 - val_loss: 0.7843
+Training Complete.
